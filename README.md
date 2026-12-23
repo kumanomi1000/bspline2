@@ -1,14 +1,14 @@
 # bspline2
-�ȉ��̋L���Ɍf�ڂ����A�C�ӂ̓_��ʂ�B-�X�v���C���Ȑ������߂�T���v���A�v���ł��B<br>
+以下の記事に掲載した、任意の点を通るB-スプライン曲線を求めるサンプルアプリです。<br>
 
-[Qiita - �C�ӂ̓_��ʂ�B-�X�v���C���Ȑ������߂�i����1�j]()<br>
-[Qiita - �C�ӂ̓_��ʂ�B-�X�v���C���Ȑ������߂�i����2 �����ҁj]()<br>
+[Qiita - 任意の点を通るB-スプライン曲線を求める（その1）](https://qiita.com/kumanomi1000/items/1790486285cafc0d444b)<br>
+[Qiita - 任意の点を通るB-スプライン曲線を求める（その2 実装編）](https://qiita.com/kumanomi1000/items/1a98ff1d7ad000286850)<br>
 
-- bspline2.pro main.cpp, mainwindow.h, mainwindow.cpp, mainwindow.ui<br>Qt�T���v���A�v��
-- bspline2.zip<br>Windows 11���Qt 6.9.1 + MSVC2022 64bit�Ńr���h�������s�t�@�C���BQt�����^�C�����C�u�������K�v�B
+- bspline2.pro main.cpp, mainwindow.h, mainwindow.cpp, mainwindow.ui<br>Qtサンプルアプリ
+- bspline2.zip<br>Windows 11上のQt 6.9.1 + MSVC2022 64bitでビルドした実行ファイル。Qtランタイムライブラリが必要。
 
 &emsp;<img src="img/fig2.png">
 
-- �N�����āA�g���̔C�ӂ̈ʒu���N���b�N����ƒʉߓ_���ݒ肳��܂��B4�_�ȏ�ݒ肷���B-�X�v���C���Ȑ��Ɛ���_���\������܂��B
-- ����ɃN���b�N����ƒʉߓ_���ǉ��ݒ肳��AB-�X�v���C���Ȑ��Ɛ���_���X�V����܂��B
+- 起動して、枠内の任意の位置をクリックすると通過点が設定されます。4点以上設定するとB-スプライン曲線と制御点が表示されます。
+- さらにクリックすると通過点が追加設定され、B-スプライン曲線と制御点が更新されます。
 
